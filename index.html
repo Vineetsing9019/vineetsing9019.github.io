@@ -79,11 +79,20 @@
   .links a:hover { color: var(--accent); border-color: var(--accent); }
   .links .note { font-weight: 400; color: var(--ink-3); font-size: 14px; }
 
-  .small-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 44px; }
+  .small-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 44px; }
   .small { padding: 22px; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; display: flex; flex-direction: column; }
   .small h4 { margin: 0 0 6px; font-size: 17px; }
   .small p { margin: 0 0 14px; font-size: 14.5px; color: var(--ink-2); flex: 1; }
   .small .tags { margin-bottom: 14px; }
+
+  .sub-head { margin: 56px 0 0; font-size: 18px; letter-spacing: -.01em; }
+  .sub-head + .small-grid { margin-top: 18px; }
+  .job { display: grid; grid-template-columns: 200px 1fr; gap: 32px; }
+  .job-when { font: 500 14px/1.6 var(--mono); color: var(--ink-3); }
+  .job h3 { margin: 0 0 4px; font-size: 22px; letter-spacing: -.02em; }
+  .job-org { margin: 0 0 14px; color: var(--ink-2); }
+  .job ul { margin: 0 0 18px; padding-left: 18px; color: var(--ink-2); }
+  .job li { margin-bottom: 6px; }
 
   /* skills */
   .skills { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--line); }
@@ -113,12 +122,14 @@
   footer { padding: 26px 0 40px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink-3); }
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
+  @media (max-width: 1020px) { .small-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 860px) {
     .nav-links { display: none; }
     .hero { padding: 56px 0 44px; }
     .facts { grid-template-columns: repeat(2, 1fr); }
     .project { grid-template-columns: 1fr; gap: 24px; }
-    .small-grid, .skills { grid-template-columns: 1fr; }
+    .small-grid, .skills, .job { grid-template-columns: 1fr; }
+    .job { gap: 8px; }
     .certs { grid-template-columns: repeat(2, 1fr); }
     section { padding: 60px 0; }
     .sec-head { flex-wrap: wrap; } .sec-head p { margin: 0; width: 100%; }
@@ -135,11 +146,13 @@
   <div class="wrap">
     <a class="nav-name" href="#top">Vineetsing Girase</a>
     <nav class="nav-links">
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#certificates">Certificates</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
+      <a href="assets/Vineetsing_Girase_Resume.pdf" target="_blank" rel="noopener"><b>Resume</b></a>
     </nav>
   </div>
 </header>
@@ -149,15 +162,16 @@
     <div class="wrap">
       <p class="eyebrow">Java Full Stack Developer · open to entry-level roles</p>
       <h1>Vineetsing Girase<br><span>I build back ends in Spring Boot and front ends in React.</span></h1>
-      <p class="lead">BCA graduate (First Class, 2025), trained in Java Full Stack Development at I.T. Vedant. I write REST APIs with Spring Boot and Spring Data JPA, secure them with Spring Security and JWT, store data in MySQL, and connect them to React. Every project below has its source code on GitHub, and most of them have a live demo.</p>
+      <p class="lead">Software Developer Intern at Tsunami by HTI, BCA graduate (First Class, 2025), trained in Java Full Stack Development at I.T. Vedant. I write REST APIs with Spring Boot and Spring Data JPA, secure them with Spring Security and JWT, store data in MySQL, and connect them to React. Every project below has its source code on GitHub, and the web apps have live demos you can try.</p>
       <div class="actions">
         <a class="btn btn-solid" href="#projects">See my projects</a>
+        <a class="btn btn-line" href="assets/Vineetsing_Girase_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
         <a class="btn btn-line" href="mailto:vinygirase@gmail.com">Email me</a>
         <a class="btn btn-line" href="https://github.com/Vineetsing9019" target="_blank" rel="noopener">GitHub</a>
         <a class="btn btn-line" href="https://www.linkedin.com/in/vineetsing-girase" target="_blank" rel="noopener">LinkedIn</a>
       </div>
       <div class="facts">
-        <div class="fact"><b>8 projects</b><small>with source code</small></div>
+        <div class="fact"><b>Software Developer Intern</b><small>Tsunami by HTI, 2026</small></div>
         <div class="fact"><b>4 certificates</b><small>I.T. Vedant, 2026</small></div>
         <div class="fact"><b>BCA, First Class</b><small>ISBM University, 2025</small></div>
         <div class="fact"><b>Badlapur, Mumbai</b><small>open to work</small></div>
@@ -165,9 +179,29 @@
     </div>
   </div>
 
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">01</span><h2>Experience</h2></div>
+      <div class="job">
+        <div class="job-when">Sep 2026 – Dec 2026<br>Remote</div>
+        <div>
+          <h3>Software Developer Intern</h3>
+          <p class="job-org">Tsunami by HTI, Mumbai · a live training platform for the hospitality industry</p>
+          <ul>
+            <li>Part of the team that moved the live platform to a PostgreSQL database: 117,000+ records in 57 tables, each table checked against the old data before go-live.</li>
+            <li>Wrote and tested SQL queries and database functions for more than 220 backend workflows; helped prepare backups and a rollback plan for the switch-over.</li>
+            <li>Fixed issues reported by trainers and the founders on the web and mobile apps, and tested each fix on real data before release.</li>
+            <li>Worked in an Agile way: daily progress updates, small tasks and frequent releases; Git and GitHub every day.</li>
+          </ul>
+          <div class="tags"><span>PostgreSQL</span><span>SQL</span><span>Git</span><span>GitHub</span><span>Agile</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="projects">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">01</span><h2>Projects</h2><p>Newest and biggest first</p></div>
+      <div class="sec-head"><span class="sec-num">02</span><h2>Projects</h2><p>Live demos run on free servers: the first click can take up to a minute</p></div>
 
       <article class="project">
         <div class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>ShopKart · React + Spring Boot</span></div><img src="assets/img/shopkart.jpg" alt="ShopKart product list page"></div>
@@ -230,20 +264,7 @@
         </div>
       </article>
 
-      <article class="project">
-        <div class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>vineetsing9019.github.io/pet-adoption-website</span></div><img src="assets/img/pawfriends.jpg" alt="Paw Friends home page"></div>
-        <div>
-          <p class="p-kind">Front end · React</p>
-          <h3>Paw Friends</h3>
-          <p>A pet adoption website. Visitors browse and filter pets, sign up and send an adoption request; the admin approves requests and adds or edits pets.</p>
-          <ul>
-            <li>React components and routing with React Router; forms with React Hook Form</li>
-            <li>Responsive layout in Bootstrap 5; data kept in the browser with localStorage</li>
-          </ul>
-          <div class="tags"><span>React</span><span>React Router</span><span>React Hook Form</span><span>Bootstrap 5</span></div>
-          <div class="links"><a href="https://vineetsing9019.github.io/pet-adoption-website/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/Vineetsing9019/pet-adoption-website" target="_blank" rel="noopener">Source code</a></div>
-        </div>
-      </article>
+      
 
       <article class="project">
         <div class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>mehfil-antakshari.onrender.com</span></div><img src="assets/img/mehfil.jpg" alt="Mehfil lobby screen"></div>
@@ -260,7 +281,15 @@
         </div>
       </article>
 
+      <h3 class="sub-head">Course projects</h3>
       <div class="small-grid">
+        <div class="small">
+          <p class="p-kind">React</p>
+          <h4>Paw Friends</h4>
+          <p>Pet adoption website: browse and filter pets, send an adoption request; an admin approves requests and adds or edits pets.</p>
+          <div class="tags"><span>React</span><span>React Router</span><span>Bootstrap 5</span></div>
+          <div class="links"><a href="https://vineetsing9019.github.io/pet-adoption-website/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/Vineetsing9019/pet-adoption-website" target="_blank" rel="noopener">Code</a></div>
+        </div>
         <div class="small">
           <p class="p-kind">JavaScript</p>
           <h4>Currency Converter</h4>
@@ -288,7 +317,7 @@
 
   <section id="skills">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">02</span><h2>Skills</h2></div>
+      <div class="sec-head"><span class="sec-num">03</span><h2>Skills</h2></div>
       <div class="skills">
         <div class="skill"><b>Java</b><span>Core Java, OOP, exceptions, collections, Java 8 lambdas and streams, JDBC</span></div>
         <div class="skill"><b>Spring</b><span>Spring Boot, Spring MVC, REST APIs, Spring Data JPA, Hibernate, Spring Security, JWT, validation</span></div>
@@ -302,7 +331,7 @@
 
   <section id="certificates">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">03</span><h2>Certificates</h2><p>Click one to see it full size</p></div>
+      <div class="sec-head"><span class="sec-num">04</span><h2>Certificates</h2><p>Click one to see it full size</p></div>
       <div class="certs">
         <a class="cert" href="assets/img/web-development-essentials.jpg" target="_blank" rel="noopener"><img src="assets/img/web-development-essentials-thumb.jpg" alt="Web Development Essentials certificate"><b>Web Development Essentials</b><small>I.T. Vedant · Jun 2026</small></a>
         <a class="cert" href="assets/img/java-essentials.jpg" target="_blank" rel="noopener"><img src="assets/img/java-essentials-thumb.jpg" alt="Java Essentials certificate"><b>Java Essentials</b><small>I.T. Vedant · Sep 2026</small></a>
@@ -314,7 +343,7 @@
 
   <section id="education">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">04</span><h2>Education</h2></div>
+      <div class="sec-head"><span class="sec-num">05</span><h2>Education</h2></div>
       <div class="edu">
         <div class="yr">2026</div><div><b>Java Full Stack Development</b><small>I.T. Vedant Education, Mumbai</small></div>
         <div class="yr">2025</div><div><b>Bachelor of Computer Applications (BCA), First Class</b><small>ISBM University</small></div>
@@ -330,6 +359,7 @@
       <p>I'm open to Java Full Stack and Java Backend Developer roles in Mumbai, Thane or remote. Email is the fastest way to reach me.</p>
       <div class="actions">
         <a class="btn btn-solid" href="mailto:vinygirase@gmail.com">vinygirase@gmail.com</a>
+        <a class="btn btn-line" href="assets/Vineetsing_Girase_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
         <a class="btn btn-line" href="https://www.linkedin.com/in/vineetsing-girase" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn btn-line" href="https://github.com/Vineetsing9019" target="_blank" rel="noopener">GitHub</a>
       </div>
@@ -340,6 +370,13 @@
 <footer>
   <div class="wrap"><span>© 2026 Vineetsing Girase</span><span>Badlapur, Mumbai · India</span></div>
 </footer>
+
+<script>
+  // The live demos run on free servers that sleep when nobody uses them.
+  // Wake them up as soon as this page opens, so they are ready by the time you click.
+  ['https://mitu-ai.onrender.com/api/status', 'https://mehfil-antakshari.onrender.com/healthz']
+    .forEach(function (u) { fetch(u, { mode: 'no-cors', cache: 'no-store' }).catch(function () {}); });
+</script>
 
 </body>
 </html>
