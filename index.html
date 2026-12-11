@@ -77,6 +77,8 @@
   .links { display: flex; gap: 20px; font-weight: 600; font-size: 15px; }
   .links a { text-decoration: none; border-bottom: 1.5px solid var(--ink); padding-bottom: 1px; }
   .links a:hover { color: var(--accent); border-color: var(--accent); }
+  .demo-login { margin: 14px 0 0 !important; font-size: 13.5px !important; color: var(--ink-3) !important; }
+  .demo-login code { font: 12.5px var(--mono); color: var(--ink-2); }
   .links .note { font-weight: 400; color: var(--ink-3); font-size: 14px; }
 
   .small-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 44px; }
@@ -215,7 +217,8 @@
             <li>Every endpoint tested with a Postman collection</li>
           </ul>
           <div class="tags"><span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>JPA</span><span>MySQL</span><span>React</span></div>
-          <div class="links"><a href="https://github.com/Vineetsing9019/ShopKart" target="_blank" rel="noopener">Source code</a></div>
+          <div class="links"><a href="https://vineetsing9019.github.io/ShopKart/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/Vineetsing9019/ShopKart" target="_blank" rel="noopener">Source code</a></div>
+          <p class="demo-login">Demo login: <code>demo@shopkart.com</code> / <code>demo@123</code> · admin: <code>admin@shopkart.com</code> / <code>admin@123</code></p>
         </div>
       </article>
 
@@ -245,7 +248,8 @@
             <li>JUnit 5 and Mockito tests for the service layer</li>
           </ul>
           <div class="tags"><span>Spring Boot</span><span>Spring Security</span><span>Spring Data REST</span><span>MySQL</span><span>JUnit</span><span>Mockito</span></div>
-          <div class="links"><a href="https://github.com/Vineetsing9019/PetHaven" target="_blank" rel="noopener">Source code</a></div>
+          <div class="links"><a href="https://pethaven-demo-api.onrender.com" target="_blank" rel="noopener">Try it (Swagger)</a><a href="https://github.com/Vineetsing9019/PetHaven" target="_blank" rel="noopener">Source code</a></div>
+          <p class="demo-login">Demo login: <code>demo@pethaven.com</code> / <code>demo@123</code> · admin: <code>admin@pethaven.com</code> / <code>admin@123</code></p>
         </div>
       </article>
 
@@ -260,7 +264,7 @@
             <li>Built with Java 21 and Spring Boot 3, packaged with Docker, deployed on Render</li>
           </ul>
           <div class="tags"><span>Java 21</span><span>Spring Boot 3</span><span>Gemini API</span><span>Docker</span><span>Render</span></div>
-          <div class="links"><a href="https://mitu-ai.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/Vineetsing9019/MiTu-AI" target="_blank" rel="noopener">Source code</a><span class="note">First load can take a minute.</span></div>
+          <div class="links"><a href="https://mitu-ai.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/Vineetsing9019/MiTu-AI" target="_blank" rel="noopener">Source code</a></div>
         </div>
       </article>
 
@@ -374,7 +378,8 @@
 <script>
   // The live demos run on free servers that sleep when nobody uses them.
   // Wake them up as soon as this page opens, so they are ready by the time you click.
-  ['https://mitu-ai.onrender.com/api/status', 'https://mehfil-antakshari.onrender.com/healthz']
+  ['https://mitu-ai.onrender.com/api/status', 'https://mehfil-antakshari.onrender.com/healthz',
+   'https://shopkart-demo-api.onrender.com/categories', 'https://pethaven-demo-api.onrender.com/v3/api-docs']
     .forEach(function (u) { fetch(u, { mode: 'no-cors', cache: 'no-store' }).catch(function () {}); });
 </script>
 
